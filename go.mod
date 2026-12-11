@@ -1,6 +1,6 @@
 module github.com/tasshi-me/gh-iteration
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/cli/go-gh/v2 v2.17.1
